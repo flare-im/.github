@@ -31,4 +31,4 @@
 | 客户端 | [flare-core-sdk-engine](https://github.com/flare-im/flare-core-sdk-engine)、[flare-core-sdk](https://github.com/flare-im/flare-core-sdk) | Rust 引擎负责发送、排序、同步和本地状态，各端 SDK 提供原生接入 |
 | UI | [flare-im-design](https://github.com/flare-im/flare-im-design) | 设计令牌和跨端 IM 组件 |
 
-Core、UI 组件库和插件开发工具采用开源方式维护。Flare Social 和第一方商业插件实现独立维护，业务策略通过公开契约在 Core 之上组合。项目处于积极开发阶段，公开仓库提供源码、契约和参考应用供集成评估。
+Core、UI 组件库和插件开发工具采用开源方式维护。Flare IM 和第一方商业插件实现独立维护，业务策略通过公开契约在 Core 之上组合。项目处于积极开发阶段，公开仓库提供源码、契约和参考应用供集成评估。

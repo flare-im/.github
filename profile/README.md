@@ -33,7 +33,7 @@
 - **Plugin development** — [Build your first gRPC or WASM plugin](https://github.com/flare-im/flare-plugin-devkit), starting with the [Echo example](https://github.com/flare-im/flare-plugin-devkit/blob/main/flare-plugin-host/examples/echo_plugin.rs). See the [public catalog](https://github.com/flare-im/flare-plugin-catalog) for metadata.
 - **Pinned Core sources** — [Source baseline and checkout instructions](https://github.com/flare-im/.github/blob/main/baselines/README.md).
 
-Core, the UI kit, and plugin development tools are open source. Flare Social and first-party commercial plugin implementations are maintained separately.
+Core, the UI kit, and plugin development tools are open source. Flare IM and first-party commercial plugin implementations are maintained separately.
 
 ## Organization Focus
 
