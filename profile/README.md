@@ -37,7 +37,7 @@ Core, the UI kit, and plugin development tools are open source. Flare IM and fir
 
 ## Organization Focus
 
-Flare IM is building a reusable instant messaging stack where the realtime behavior is implemented once, tested close to the core, and exposed through platform-native SDKs. Product-specific social features, plugin capabilities, and app choices live above the core instead of leaking into transport or protocol contracts.
+Flare IM is building a reusable instant messaging stack where the realtime behavior is implemented once, tested close to the core, and exposed through platform-native SDKs. Product-specific features such as friends, groups and moments, plugin capabilities, and app choices live above the core instead of leaking into transport or protocol contracts.
 
 The current project is organized around a few firm boundaries:
 
@@ -45,7 +45,7 @@ The current project is organized around a few firm boundaries:
 - **Contracts are explicit**: proto, bindings, and SDK specs define typed boundaries before platform packages adapt them.
 - **Client behavior is shared**: send reliability, sync recovery, ordering, storage policy, and lifecycle behavior belong in the Rust client engine.
 - **UI remains portable**: design tokens and IM components give the example apps a consistent interface language without making UI rules part of the core.
-- **Business layers compose on top**: social, community, enterprise, and plugin features stay outside the business-neutral IM foundation.
+- **Business layers compose on top**: consumer messaging, community, enterprise, and plugin features stay outside the business-neutral IM foundation.
 
 ## System Map
 
@@ -75,7 +75,7 @@ The current project is organized around a few firm boundaries:
 
 ## Engineering Principles
 
-- **Neutral core**: IM infrastructure stays independent from social, community, or enterprise product policy.
+- **Neutral core**: IM infrastructure stays independent from consumer messaging, community, or enterprise product policy.
 - **One behavior source**: shared realtime behavior belongs in the Rust client engine, not in every platform app.
 - **Narrow waist**: generated SDK surfaces cross a small, stable runtime boundary instead of duplicating platform logic.
 - **Typed contracts first**: protocol and SDK surfaces use explicit fields, enums, and generated contracts.
