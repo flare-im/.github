@@ -30,7 +30,7 @@
 ## Start Building
 
 - **Core messaging** — [Start the public server and run a message smoke check](https://github.com/flare-im/flare-core-server#flare-im-core) or [browse the reference apps](https://github.com/flare-im/flare-core-examples).
-- **Plugin development** — [Build your first gRPC or WASM plugin](https://github.com/flare-im/flare-plugin-devkit), starting with the [Echo example](https://github.com/flare-im/flare-plugin-devkit/blob/main/flare-plugin-host/examples/echo_plugin.rs). See the [public catalog](https://github.com/flare-im/flare-plugin-catalog) for metadata.
+- **Plugin development** — [Build your first gRPC or WASM plugin](https://github.com/flare-im/flare-plugin-devkit), starting with the [Echo example](https://github.com/flare-im/flare-plugin-devkit/blob/main/flare-im-plugin-host/examples/echo_plugin.rs). See the [public catalog](https://github.com/flare-im/flare-plugin-catalog) for metadata.
 - **Pinned Core sources** — [Source baseline and checkout instructions](https://github.com/flare-im/.github/blob/main/baselines/README.md).
 
 Core, the UI kit, and plugin development tools are open source. Flare IM and first-party commercial plugin implementations are maintained separately.

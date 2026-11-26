@@ -18,7 +18,7 @@
 ## 开始开发
 
 - **Core 消息** · [启动公开服务端并完成消息冒烟](https://github.com/flare-im/flare-core-server/blob/main/docs/QUICKSTART.zh-CN.md)，或浏览 [Web、Tauri、Flutter、iOS、Android 参考应用](https://github.com/flare-im/flare-core-examples)。
-- **插件开发** · [插件 DevKit](https://github.com/flare-im/flare-plugin-devkit)支持 gRPC 和 WASM，可从 [Echo 示例](https://github.com/flare-im/flare-plugin-devkit/blob/main/flare-plugin-host/examples/echo_plugin.rs)开始。已发布的公开元数据见[插件目录](https://github.com/flare-im/flare-plugin-catalog)。
+- **插件开发** · [插件 DevKit](https://github.com/flare-im/flare-plugin-devkit)支持 gRPC 和 WASM，可从 [Echo 示例](https://github.com/flare-im/flare-plugin-devkit/blob/main/flare-im-plugin-host/examples/echo_plugin.rs)开始。已发布的公开元数据见[插件目录](https://github.com/flare-im/flare-plugin-catalog)。
 - **固定版本** · [Core 源码基线](https://github.com/flare-im/.github/blob/main/baselines/README.md)提供可复现的源码检出入口。
 
 ## 仓库职责
